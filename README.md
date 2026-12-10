@@ -1,4 +1,4 @@
-# Café DAW 2026
+# Café DAW
 
 Página web estática de ejemplo creada con HTML y CSS.
 
